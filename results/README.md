@@ -15,4 +15,4 @@ Across all registers evaluated at full scale:
 
 The 64k+ variants lead the baselines on fertility and single-token retention; byte-fallback has a separate trade-off. The full tables and methodology can be found in [`docs/paper.md`](../docs/paper.md) and [`docs/explainer.md`](../docs/explainer.md).
 
-The paper is also available as a [preprint on Preprints.org](https://doi.org/10.20944/preprints202611.1598.v1) (version 1, not peer-reviewed).
+The paper is available on [arXiv](https://arxiv.org/abs/2611.20126) (cs.CL, version 1, not peer-reviewed) and as a copy on [Preprints.org](https://doi.org/10.20944/preprints202611.1598.v1).

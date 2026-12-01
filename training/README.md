@@ -1,6 +1,6 @@
 # Training
 
-> Part of the [Sindhi Tokenizer](https://github.com/alinawazcode/sindhi-tokenizer) project. Paper: [preprint on Preprints.org](https://doi.org/10.20944/preprints202611.1598.v1) (not peer-reviewed).
+> Part of the [Sindhi Tokenizer](https://github.com/alinawazcode/sindhi-tokenizer) project. Paper: [arXiv:2611.20126](https://arxiv.org/abs/2611.20126) (not peer-reviewed).
 
 `train_tokenizer.py` holds the final settings. This file describes how the corpus was assembled; the exact code is in `notebooks/`.
 
