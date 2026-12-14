@@ -24,6 +24,7 @@ A subword tokenizer purpose-built for the **Sindhi language** (سنڌي) in the 
 - 🤗 **Hugging Face Hub**: [alinawazmahar/sindhi-tokenizer](https://huggingface.co/alinawazmahar/sindhi-tokenizer)
 - 📦 **Zenodo Archive (v1.0.0, citable DOI)**: [10.5281/zenodo.23962474](https://doi.org/10.5281/zenodo.23962474)
 - 📄 **Paper on arXiv (cs.CL, not peer-reviewed)**: [A Corpus-Driven SentencePiece Unigram Tokenizer for Sindhi: Design and Benchmark Against Fourteen Existing Tokenizers](https://arxiv.org/abs/2611.20126) (also on [Preprints.org](https://doi.org/10.20944/preprints202611.1598.v1))
+- 🎓 **Author on Google Scholar**: [Ali Nawaz](https://scholar.google.com/citations?user=IJd0tQ0AAAAJ)
 - 📝 **Earlier Manuscript Draft**: [`docs/paper.md`](docs/paper.md)
 - 🔬 **Technical Explainer**: [`docs/explainer.md`](docs/explainer.md)
 - 📊 **Benchmark Results**: [`results/README.md`](results/README.md)
